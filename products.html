@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Delights Bakery - Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <!-- Same header as index.html -->
+        <div class="logo">
+            <img src="images/logo.png" alt="Sweet Delights Bakery Logo">
+            <h1>Sweet Delights Bakery</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle">🌙 Dark Mode</button>
+        <div class="cart">Cart: <span id="cart-count">0</span></div>
+    </header>
+
+    <main>
+        <h2>Our Products</h2>
+        <div class="products-grid">
+            <article class="product">
+                <img src="images/product1.jpg" alt="Fresh Pastries">
+                <h3>Classic Croissants</h3>
+                <p>Buttery and flaky croissants baked fresh daily.</p>
+                <p class="price">$3.50</p>
+                <button class="add-to-cart" data-name="Classic Croissants" data-price="3.50">Add to Cart</button>
+            </article>
+
+            <article class="product">
+                <img src="images/product2.jpg" alt="Donuts">
+                <h3>Glazed Donuts</h3>
+                <p>Soft donuts with sweet glaze.</p>
+                <p class="price">$2.00</p>
+                <button class="add-to-cart" data-name="Glazed Donuts" data-price="2.00">Add to Cart</button>
+            </article>
+
+            <article class="product">
+                <img src="images/product3.jpg" alt="Cakes">
+                <h3>Chocolate Cake</h3>
+                <p>Rich chocolate layer cake.</p>
+                <p class="price">$25.00</p>
+                <button class="add-to-cart" data-name="Chocolate Cake" data-price="25.00">Add to Cart</button>
+            </article>
+
+            <article class="product">
+                <img src="images/product4.jpg" alt="Pastries">
+                <h3>Assorted Pastries</h3>
+                <p>Variety of fresh pastries.</p>
+                <p class="price">$4.00</p>
+                <button class="add-to-cart" data-name="Assorted Pastries" data-price="4.00">Add to Cart</button>
+            </article>
+
+            <article class="product">
+                <img src="images/product5.jpg" alt="Croissants">
+                <h3>Almond Croissant</h3>
+                <p>Filled with almond paste.</p>
+                <p class="price">$4.50</p>
+                <button class="add-to-cart" data-name="Almond Croissant" data-price="4.50">Add to Cart</button>
+            </article>
+
+            <article class="product">
+                <img src="images/product6.jpg" alt="Cakes and Donuts">
+                <h3>Custom Cake</h3>
+                <p>Order your custom design.</p>
+                <p class="price">$35.00</p>
+                <button class="add-to-cart" data-name="Custom Cake" data-price="35.00">Add to Cart</button>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sweet Delights Bakery</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
